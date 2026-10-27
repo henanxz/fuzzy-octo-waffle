@@ -478,8 +478,7 @@
         </div>
 
         <div class="footer-note">
-            ⚡ 数据基于 <strong>2026-08-01</strong> 运费速算表 · 覆盖 顺丰 · 德邦 · 韵达 · 跨越速运
-            <br /> 跨越速运仅保留 <strong>本省市、江浙沪皖、京津冀</strong> 互发线路
+            ⚡ 数据基于 <strong>2026-08-01</strong> 运费速算表 · 覆盖 顺丰 · 德邦 · 韵达
             <br /> 实际运费以账单为准，软件开发人赵辉涛
         </div>
     </div>
@@ -1544,100 +1543,8 @@
             }
         };
 
-        // -------- 跨越速运 (仅保留本省市、江浙沪皖、京津冀) --------
-        const KY_DATA = {
-            "同城": {
-                "青岛": { "青岛市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.9 } },
-                "乌鲁木齐": { "乌鲁木齐市": { base20: 23, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.2 } },
-                "保定": { "保定市": { base20: 22, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.3 } },
-                "福州": { "福州市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } },
-                "湖州": { "湖州市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 } },
-                "黄冈": { "黄冈市": { base20: 18, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } },
-                "南昌": { "南昌市": { base20: 16, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.9 } },
-                "南京": { "南京市": { base20: 18, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.8 } },
-                "肇庆": { "肇庆市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } },
-                "惠州": { "惠州市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } }
-            },
-            "省内": {
-                "保定": { "北京市": { base20: 22, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.3 },
-                    "天津市": { base20: 22, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.3 },
-                    "河北省保定以外地市": { base20: 22, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.3 } },
-                "福州": { "福建省福州以外地市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } },
-                "湖州": { "浙江省湖州以外地市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 },
-                    "上海市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 },
-                    "江苏省": { base20: 18, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.8 },
-                    "安徽省": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 } },
-                "黄冈": { "湖北省黄冈以外地市": { base20: 19, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } },
-                "南京": { "浙江省": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 },
-                    "上海市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 },
-                    "江苏省南京以外地市": { base20: 18, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.8 },
-                    "安徽省": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 0.9 } },
-                "青岛": { "德州市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 },
-                    "烟台市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 },
-                    "威海市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 },
-                    "淄博市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 },
-                    "济南市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 },
-                    "泰安市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 },
-                    "潍坊市": { base20: 18, extra1_20: 1.0, extra20_100: 1.0, extra100: 0.8 } },
-                "惠州": { "深圳市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "江门市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "中山市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "东莞市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "肇庆市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "珠海市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "广州市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "佛山市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "汕头市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "河源市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 },
-                    "清远市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } },
-                "肇庆": { "广东省肇庆、茂名以外地市": { base20: 20, extra1_20: 1.1, extra20_100: 1.1,
-                        extra100: 1.0 } },
-                "南昌": { "江西省南昌以外地市": { base20: 18, extra1_20: 1.1, extra20_100: 1.1, extra100: 1.0 } }
-            },
-            // 隔日达：仅保留本省、江浙沪皖、京津冀，其他跨省已删除
-            "隔日": {
-                "沈阳": { "天津市": { base20: 28, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "廊坊市": { base20: 28, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "北京市": { base20: 28, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 } },
-                "保定": { "辽宁省": { base20: 36, extra1_20: 1.7, extra20_100: 1.7, extra100: 1.6 } },
-                "重庆": { "贵州省": { base20: 30, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "湖南省": { base20: 33, extra1_20: 1.6, extra20_100: 1.6, extra100: 1.4 },
-                    "湖北省": { base20: 36, extra1_20: 1.7, extra20_100: 1.7, extra100: 1.5 } },
-                "福州": { "广西": { base20: 40, extra1_20: 2.1, extra20_100: 2.1, extra100: 1.6 },
-                    "浙江省": { base20: 37, extra1_20: 2.1, extra20_100: 2.1, extra100: 1.5 },
-                    "江苏省": { base20: 37, extra1_20: 2.1, extra20_100: 2.1, extra100: 1.5 } },
-                "郑州": { "湖南省": { base20: 30, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.3 },
-                    "安徽省": { base20: 28, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.2 },
-                    "河北省石家庄市": { base20: 28, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.1 } },
-                "南宁": { "海南省": { base20: 37, extra1_20: 1.8, extra20_100: 1.8, extra100: 1.6 },
-                    "湖南省": { base20: 37, extra1_20: 1.8, extra20_100: 1.8, extra100: 1.6 } },
-                "西安": { "重庆市": { base20: 35, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.4 },
-                    "山西省": { base20: 35, extra1_20: 1.8, extra20_100: 1.8, extra100: 1.6 } },
-                "黄冈": { "江西省": { base20: 28, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.2 },
-                    "湖南省": { base20: 27, extra1_20: 1.3, extra20_100: 1.3, extra100: 1.2 },
-                    "安徽省": { base20: 33, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.3 },
-                    "河南省": { base20: 28, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.3 } },
-                "南昌": { "福建省": { base20: 35, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "浙江省": { base20: 35, extra1_20: 1.6, extra20_100: 1.6, extra100: 1.4 },
-                    "江苏省": { base20: 35, extra1_20: 1.6, extra20_100: 1.6, extra100: 1.4 },
-                    "湖南省": { base20: 29, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "湖北省": { base20: 30, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "广东省": { base20: 39, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.3 },
-                    "安徽省": { base20: 32, extra1_20: 1.6, extra20_100: 1.6, extra100: 1.4 } },
-                "青岛": { "江苏省": { base20: 28, extra1_20: 1.4, extra20_100: 1.4, extra100: 1.2 },
-                    "天津市": { base20: 30, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.3 } },
-                "惠州": { "广西": { base20: 44, extra1_20: 1.8, extra20_100: 1.8, extra100: 1.6 },
-                    "福建省": { base20: 35, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.4 },
-                    "江西省": { base20: 43, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.4 },
-                    "湖南省": { base20: 44, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.4 } },
-                "肇庆": { "广西": { base20: 44, extra1_20: 1.8, extra20_100: 1.8, extra100: 1.6 },
-                    "福建省": { base20: 35, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.4 },
-                    "湖南省": { base20: 44, extra1_20: 1.5, extra20_100: 1.5, extra100: 1.4 } }
-            }
-        };
-
         // ============================================================
-        //  3. 计算函数 (不变)
+        //  3. 计算函数
         // ============================================================
 
         function calcSF(rule, weight) {
@@ -1678,17 +1585,8 @@
             return first3 + (weight - 3) * extra;
         }
 
-        function calcKY(rule, weight) {
-            if (!rule) return Infinity;
-            const { base20, extra1_20, extra20_100, extra100 } = rule;
-            if (weight <= 20) return base20;
-            if (weight <= 40) return base20 + (weight - 20) * extra1_20;
-            if (weight <= 120) return base20 + 20 * extra1_20 + (weight - 40) * extra20_100;
-            return base20 + 20 * extra1_20 + 80 * extra20_100 + (weight - 120) * extra100;
-        }
-
         // ============================================================
-        //  4. 匹配与查询 (包含跨越跨省过滤)
+        //  4. 匹配与查询
         // ============================================================
 
         function normalizeDest(input) {
@@ -1741,18 +1639,6 @@
                 seen.add(uid);
                 return true;
             });
-        }
-
-        // ---- 跨越跨省过滤 ----
-        const YRD = new Set(['江苏', '浙江', '上海', '安徽']);
-        const JJJ = new Set(['北京', '天津', '河北']);
-
-        function isAllowedKY(originProv, destProv) {
-            if (!originProv || !destProv) return false;
-            if (originProv === destProv) return true;
-            if (YRD.has(originProv) && YRD.has(destProv)) return true;
-            if (JJJ.has(originProv) && JJJ.has(destProv)) return true;
-            return false;
         }
 
         function queryAll(dest, weight) {
@@ -1850,34 +1736,6 @@
                             raw: price,
                             type: '德邦小件'
                         });
-                    }
-                }
-            }
-
-            // 跨越速运 (增加跨省过滤)
-            for (const [mode, origins] of Object.entries(KY_DATA)) {
-                for (const [origin, destMap] of Object.entries(origins)) {
-                    const matched = matchDest(normalized, destMap);
-                    if (matched) {
-                        // 获取始发地省份和目的地省份
-                        const originProv = DEST_MAP[origin] || origin;
-                        const destProv = DEST_MAP[matched] || matched;
-                        // 检查是否允许该跨省线路
-                        if (!isAllowedKY(originProv, destProv)) {
-                            continue; // 跳过不允许的跨省
-                        }
-                        const price = calcKY(destMap[matched], w);
-                        if (isFinite(price) && w >= 20) {
-                            const modeLabel = mode === '同城' ? '同城次日' : mode === '省内' ? '省内次日' : '隔日达';
-                            results.push({
-                                carrier: `跨越${modeLabel}`,
-                                origin: origin,
-                                dest: matched,
-                                price: Math.round(price * 100) / 100,
-                                raw: price,
-                                type: '跨越'
-                            });
-                        }
                     }
                 }
             }
@@ -2065,13 +1923,12 @@
             setTimeout(doSearch, 400);
         });
 
-        console.log('🚚 运费速算引擎 v5.0 · 跨越仅保留本省市、江浙沪皖、京津冀');
+        console.log('🚚 运费速算引擎 v5.1 · 已移除跨越速运');
         console.log(`✅ 顺丰: ${Object.keys(SF_DATA).length} 个始发地`);
         console.log(`✅ 韵达: 南京→江浙沪皖`);
         console.log(`✅ 德邦大票: ${Object.keys(DB_DP_DATA).length} 个始发地`);
         console.log(`✅ 德邦重货: ${Object.keys(DB_ZH_DATA).length} 个始发地`);
         console.log(`✅ 德邦小件: ${Object.keys(DB_XJ_DATA).length} 个始发地`);
-        console.log(`✅ 跨越: 同城${Object.keys(KY_DATA.同城).length} 省内${Object.keys(KY_DATA.省内).length} 隔日${Object.keys(KY_DATA.隔日).length} (已过滤跨省)`);
     </script>
 </body>
 </html>
